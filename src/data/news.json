@@ -1,7 +1,7 @@
 {
   "en": [
     {
-      "id": "en-1796436548989-4",
+      "id": "en-1796520056780-3",
       "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others - Yahoo Tech",
       "excerpt": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others  Yahoo Tech",
       "date": "2026-12-05",
@@ -9,7 +9,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1796436548989-0",
+      "id": "en-1796520056780-0",
       "title": "Oracle AI Agent Memory and NVIDIA OpenShell for Multi-Agent Workflows - Oracle Blogs",
       "excerpt": "Oracle AI Agent Memory and NVIDIA OpenShell for Multi-Agent Workflows  Oracle Blogs",
       "date": "2026-12-04",
@@ -17,7 +17,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1796436548989-1",
+      "id": "en-1796520056780-1",
       "title": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook - Benzinga",
       "excerpt": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook  Benzinga",
       "date": "2026-12-04",
@@ -49,6 +49,14 @@
       "category": "Industry News"
     },
     {
+      "id": "en-1796520056780-5",
+      "title": "Why Oracle Stock Is Falling Today - Nasdaq",
+      "excerpt": "Why Oracle Stock Is Falling Today  Nasdaq",
+      "date": "2026-12-04",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mdFBDWGs2R0xJUzl4NVIza0ZQTllGOXJyYWpnQUJZWU84SEJCLUlRQk4taHVMcVhZY0J1OEdzZ09NTHhQTE5DQWRyMkh0aTV1dkZVSE9qX3ZPLUtHYmxKZmgtZHg5bGdDV3hkeHNxQQ?oc=5",
+      "category": "Industry News"
+    },
+    {
       "id": "en-1796329275737-1",
       "title": "Microsoft vs. Oracle: AI Build-Out Costs Split Two Cloud Giants as 2027 Looms - BigGo Finance",
       "excerpt": "Microsoft vs. Oracle: AI Build-Out Costs Split Two Cloud Giants as 2027 Looms  BigGo Finance",
@@ -70,6 +78,14 @@
       "excerpt": "Oracle to Face Bondholders Who Say It Hid Its OpenAI Risk  Yahoo Finance",
       "date": "2026-12-03",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEkxMEtPWWFJOE03c0FRZDlfWTE5eENLSy1rYzhXOC1Ka1dUZVdHemNpamotUS1PWWJHa3FGUE13MkFxaTJ3dDJjRHU3UGY5end1emgzb3N1cWR3ajRkcjE2dkQ3aTd2dnNXR3dHTDZNYXg5MUlBcWp0WDhmR0hLR0VwRzdPbW5GNGIzaUxwMWtwNVVNNGItLVVmaE1lXzNl?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1796520056780-2",
+      "title": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline - Bloomberg.com",
+      "excerpt": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline  Bloomberg.com",
+      "date": "2026-12-03",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcy1LQnRZbGhYZF9VLXEyNVQ5QklqVlZQcUJkV2c5bS1LdmRERTh2UExodjhYR1hDRldHd2RLQTQ2WnhackJKWU9tdFR0U1Mwa3pQZ1ktMkRBcDFBdVBQMHlvTHdkQldGRmhaQ2tUSUtZM2Z0VDNfbGpNZkZ4MHJGTjVFcjZkTGZmTDRROWpjdEQxQ0hpTUdvQW9SelZfTURXNERvMXoybHRyb2kxeVE?oc=5",
       "category": "Industry News"
     },
     {
@@ -697,7 +713,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1796329275737-4",
+      "id": "en-1796520056780-4",
       "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports - Reuters",
       "excerpt": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports  Reuters",
       "date": "2026-11-06",
@@ -759,41 +775,17 @@
       "date": "2026-11-06",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXFhaDRlRjBvZktGaFM2eExYdGpJakRNazYxc2Y2UWoyMDJzS1VFb2Z5ZTNkSVhMRHBTbUdtb25kZHJUdkpRVXRQU1hQVGtIbS1maVNoeGhSZ2pHOGF1aDY3R1AwSTU4TmlmSEdEc19RYlowVXAzc0NlSzdVZ2xBZXduc2FzT3ViQ0xDS3RYdklKMzFnVzRtUkZKQnVBWlBDTWtGcGZUU01ZSktQTG5aOE9lbXE?oc=5",
       "category": "Industry News"
-    },
-    {
-      "id": "en-1793925413750-0",
-      "title": "Oracle Database pitches one engine to tame enterprise AI data - SiliconANGLE",
-      "excerpt": "Oracle Database pitches one engine to tame enterprise AI data  SiliconANGLE",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXVRQnRIMUt6SFJLbFRvOFFWYWcwZWE3SFdrRWJORDRtd2dQY0FFcFlsQ1lpUWFOdV9DQl9yNk1FaUtUb3hUMzBzT0M2Q1l4VDBlLWNwQ21TdTFMSC13TVhpRVFfbmVPSlR4MXdYOWlKaFZPRWN3akpZS3VBeE53VDhkUTFYYTJjZTdjQTV4U09fSk42S25tZ2ZKN1ZqWDdjQlAweUlwMkhSMjdhNXc?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1793925413750-3",
-      "title": "Oracle named a Leader in 2026 Gartner® Magic Quadrant™ for Strategic Cloud Platform Services - CIO",
-      "excerpt": "Oracle named a Leader in 2026 Gartner® Magic Quadrant™ for Strategic Cloud Platform Services  CIO",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaFZkdzB1Z1RrV0lDVm5xX0M4LXpCaTlzbm5KRU9HdzE1ekNpRXdVQjE0dVBmQWo4Y1U0UDJfMHl6VE1NUjk4eW1CZnEtb2ZkWnl5SVE1YllJQ2dqN1ZEQ3BnUF9ucDlEQ2JQaDJOUXdHdW5tLS1WV05yZnlWcnpFX0N1UGlybFZRcndsc3dwX1BnLTFqYkFDRU5KeG5Zd1IzbjlMRG5RWGk0dzRDTE01dlZ6UU1Hd3dNTXVIbmhQVEZnSlhBZENKXzNZYw?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1793925413750-4",
-      "title": "Oracle Just Walked Away From a $7 Billion Tencent AI Deal - 24/7 Wall St.",
-      "excerpt": "Oracle Just Walked Away From a $7 Billion Tencent AI Deal  24/7 Wall St.",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREJLbnV6X2d5NHg0RWYyVDBCb0h4eWgwZkdVODAtM0Y1S2h3dTlVY25FcVBIT21KblhZSW53c3Y3Z1NnZmtudm5tSEFKdUtxZ3NQaHlyV0tLR3NrbEVMcXhHUzJ3ZGhGTzlfbXQ5OW42dlZQazVWanRvekYyd1BzejJoc1ZRaEJwSHBKeUh2LVZHR3IzS1BfN2tjeExKNTdkS3c?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1793925413750-5",
-      "title": "Oracle CSO Gary Miller on How Oracle’s Agentic Apps and Expertise Are Helping Customers Thrive in the AI Era - Cloud Wars",
-      "excerpt": "Oracle CSO Gary Miller on How Oracle’s Agentic Apps and Expertise Are Helping Customers Thrive in the AI Era  Cloud Wars",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSVBaYkNQRFNoX0NRcGlJODhRY3hLN1NZUkpyWVNCZHJjWU9sZmVTWkVqd0hyNDY2WlktNUp5M1N0VG9kb2I0WndJQ2V4cWJ6cXRONjJVTEw0ZFRISUdYbnNWSDlQejZFVldKOVh0Y3ZUcjBRMElUVW5jWHU3VHd5ZXFlcTE2TW5kcVp1Z0lXc1NvWm9GNURCU2Y3NTZmSUhzbmlsU1NLYzZ0QkhtYXdhZVhtNzBmakR0aGh0WEpJeG01U1ZyenJkbmtZSW5EQ3ZaaWpuV3c3M1NYQUtGUFpkaUdjcEhjN2s?oc=5",
-      "category": "Industry News"
     }
   ],
   "ko": [
+    {
+      "id": "ko-1796520057142-0",
+      "title": "오라클 신용위험 확대…AI 투자 불확실성 - 더페어",
+      "excerpt": "오라클 신용위험 확대…AI 투자 불확실성  더페어",
+      "date": "2026-12-05",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pOS1zOWdtQ3g3MUF0elBMbWhteXpycWkzcklXcnJDeGpyTG45S1c3cWtUc2FGYWNlckhfMkpsU0Y5OVJGYmNucGFCWUt5bEZtM3JxSkd4S1RrYnBnZDdUSENwRVBEWUV2bUtCb09lbG_SAXRBVV95cUxNZnd1ai1MckszekRtYTRiZkxoYnY5OVdkM2lja21JMEN3a0ZTNEd1WXpfdEQ1X3o3VkdIQzE0MGFMZGJZV2o5UVNadjZiMlhsdEZiZHNVcXFaZlNMWnhCR2U0ME1uVWNqMnowX0l5QTBhRWVQdw?oc=5",
+      "category": "Industry News"
+    },
     {
       "id": "ko-1796436549411-0",
       "title": "[美특징주]오라클, 오픈AI 매출 성장 우려에 대규모 데이터센터 계약 부담…주가 8%↓ - 이데일리",
@@ -803,7 +795,15 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1796436549411-3",
+      "id": "ko-1796520057142-4",
+      "title": "[美특징주]오라클, 개장전 6% 하락…'핵심 고객사' 오픈AI 매출 부진 보도 여파 - 이데일리",
+      "excerpt": "[美특징주]오라클, 개장전 6% 하락…'핵심 고객사' 오픈AI 매출 부진 보도 여파  이데일리",
+      "date": "2026-12-04",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3JMZ3lXNFA2VjJaVC00Xzg3UGxYVXFyb0VhUi1tdWE2SFRjbk55Tm16dDlQTHRLc1lQRDM2TTFwOG1PZFMzbzFyQ1hCSXVOemZPaE1NVlFrbVFJSTd0V0NvQTlkYXc3YXFlN19zdzlQOC1rdzNTMkptZlBkUHNCRw?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "ko-1796520057142-3",
       "title": "오라클 주가 하락과 클라우드 투자·부채 부담 - 머니터링",
       "excerpt": "오라클 주가 하락과 클라우드 투자·부채 부담  머니터링",
       "date": "2026-12-03",
@@ -819,7 +819,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1796436549411-2",
+      "id": "ko-1796520057142-1",
       "title": "AI 트레이드 귀환, 아직 싼 AI주 3종목: 오라클·퀄컴·뉴타닉스 - Investing.com 한국어",
       "excerpt": "AI 트레이드 귀환, 아직 싼 AI주 3종목: 오라클·퀄컴·뉴타닉스  Investing.com 한국어",
       "date": "2026-12-02",
@@ -827,7 +827,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1796436549411-1",
+      "id": "ko-1796520057142-2",
       "title": "오라클, AI 인프라 확장에 200억 달러 확보…재무 건전성 시험대 - 제민일보",
       "excerpt": "오라클, AI 인프라 확장에 200억 달러 확보…재무 건전성 시험대  제민일보",
       "date": "2026-11-30",
@@ -1120,22 +1120,6 @@
       "excerpt": "오라클, 227조원 AI 데이터센터 차질… 발전 설비 허가 내년으로  Chosunbiz",
       "date": "2026-11-06",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT0tTT1l1ZjhVN1JuMmNMRm02SWdrc1psNUhDSnk3eUctZDlaUTQ4X19GeXFyaTBNR3R2U1JsV0hGSG1rTmV3Y1Z0Nnp5MnJ0MTZkYzJYSWNtQ3hWSnpHbkg1Z1hoMDFkdVZXZVRpLWJ6S3VGMnlFazVJb3NGN1U2WVpn0gGWAUFVX3lxTE01NERZbHRuX0l2cW11WldNTk5SOE1PcUJIQ1F0XzBUT1NFbTkxUzRkQk1wczhGQzNvVXptT2ZiOGNjT2dScDRSVURrZDYyeEhWeDBEMjdrSTBsN3RkQkM3dmZpRWR6Vk9YM2JNSW9VNkxXb2Z4aHJvWThGS1F1dWxpRlRaRmNHY29KT1VDbWFZM2E2YnM4dw?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "ko-1794009156315-4",
-      "title": "AI 칩 다변화부터 서비스까지, 오라클 OCI의 진화 - 바이라인네트워크",
-      "excerpt": "AI 칩 다변화부터 서비스까지, 오라클 OCI의 진화  바이라인네트워크",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LUEp0cG5BVFJmejNRX2N3Qmdzd0xLbTV5N1Nra1hUM2s5RWJ3ampkbFVGamUyaEpEcWpkX2xKTkxrdV9iZnpEVEh2ZGR5UQ?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "ko-1794009156315-5",
-      "title": "오라클, 텐센트와 9조원대 AI 반도체 임대계약 취소 - 디일렉",
-      "excerpt": "오라클, 텐센트와 9조원대 AI 반도체 임대계약 취소  디일렉",
-      "date": "2026-11-05",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40OVlHYmlQVnpOLWlScFpXSXZ4WnZaMEpQdk93emFYVkxuTUVBaHg2VUxHcDg5N29nUWRmeEFWemlZS2pKT18zY2UtcEZGSlVuVmVoano2T2F2X29SVi1ETHNmVzVvQQ?oc=5",
       "category": "Industry News"
     }
   ]
