@@ -1,6 +1,46 @@
 {
   "en": [
     {
+      "id": "en-1796891961639-2",
+      "title": "Post-Quantum Cryptography at Oracle: Accelerating Our Path, Together - Oracle Blogs",
+      "excerpt": "Post-Quantum Cryptography at Oracle: Accelerating Our Path, Together  Oracle Blogs",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUNxaDF2Zl9NRmVWU3A0NmoxZ3hqUmJnX1B5NGgzUGlKZUMtdmxpM1FFUzlwUWlCRU9GakthQkRvbm5ORUNSaXI1bm1iU2tDWU14R3JqX0oyaGl5MWJYWnhneXN5NlhlQUlEc1N5OFRxWTRBVVRiYnh5bUl6eUlOQ2ZMejlfVFBFdTBINmc0VDRFYlladEUtRHM3VHk1S2FxdVE?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1796891961639-4",
+      "title": "Oracle puts a trusted agent engine inside its database - Dealroom",
+      "excerpt": "Oracle puts a trusted agent engine inside its database  Dealroom",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcVgwaUlMQjBUdUgtelZ5eXlkS0hfZDg4TWZmTnViVTN1NjY2RUQ4YVQtb2laZzRsZE4xMnBMdUh5S09YZEhNU1BQYUZKczFoZUI2RmZLeExwWkRYLW5hbURUZ0dEUVlUaHdfZUd1SlhsUVpJbENYN2YtNUh5MzNlWXF2SEhJYzFJQjFJdHljTkFVQQ?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1796891961639-5",
+      "title": "SolarWinds Extends Database Observability to Oracle Cloud Infrastructure - VMblog",
+      "excerpt": "SolarWinds Extends Database Observability to Oracle Cloud Infrastructure  VMblog",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlo3QndsQW50T3J5SVBYdkxpcURudlJNOTNoY3Fkak1sSXBPalRYdlVyX1o2Rlg4em1icGFKVjJmU0o2cDVYX3E1SHdCODktb1pFR1hHcmxSUElxd2UtVDJfbVJxZVZkVVBkakJ4ZUp6VXBBcVNPSVVJY1NycTktbGZYaW9RdFYwRlQtWFhGNnFLcEhKRW04NFNPSE0wdw?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1796891961639-0",
+      "title": "Exclusive: Oracle rejects claims it monetizes, uses veteran EHR data for AI training - FedScoop",
+      "excerpt": "Exclusive: Oracle rejects claims it monetizes, uses veteran EHR data for AI training  FedScoop",
+      "date": "2026-12-09",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZIZ2ZfdjNFY00wcGZWQ0ZnNjJqb19jNExWUEEtNDJpR1dMWWJVdmlGNEtxd0lfQVNwUzVMazZ1aHFtNTd5OGQ1THJQQ195X3llSjZ3ME9keEVaY3ZvdncwTW0yWUtVeDF4OEVsakVQS2NLWm5qY0hnTnNmaDE1VmMzM3FCUjhEMzdiUHJn?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1796891961639-1",
+      "title": "Not Database Software. Not Cloud Computing. This Is the Real Reason Oracle Stock Could Soar. - Yahoo Finance",
+      "excerpt": "Not Database Software. Not Cloud Computing. This Is the Real Reason Oracle Stock Could Soar.  Yahoo Finance",
+      "date": "2026-12-09",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbklQTC1BY2lsbmE3YTRRZXJNZGF5czh1SGVXUDJkODFLbHMtSEdsVFNjeXVSamZGakV2dGhaUU9MUEx0V2VNUWFob0RWVE9ONE53Y0JpX1J2TUg3QU5RRDNVa2JhTEg0MUsxZy1rVmhzZFY3d3dWUjVwV1p6OTZjS3pCSEFMZjlWcE9BcmpnaFNMZGptc2FlX3VkQQ?oc=5",
+      "category": "Industry News"
+    },
+    {
       "id": "en-1796711754339-1",
       "title": "Start your post-quantum transition with Oracle Database today - Oracle Blogs",
       "excerpt": "Start your post-quantum transition with Oracle Database today  Oracle Blogs",
@@ -17,7 +57,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1796790375072-1",
+      "id": "en-1796891961639-3",
       "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground. - Barron's",
       "excerpt": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It’s AI’s Biggest Battleground.  Barron's",
       "date": "2026-12-08",
@@ -767,19 +807,27 @@
       "date": "2026-11-10",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTZveDY1YW5zNHBuZ0tSM2FyZjlYejJYbDNIVWJ0UUNpcS1FQ1JUanZVR2QzdUhUZTd0azgxQzVmbkNwWjl4cHc4TEdhOEpsVkRYUGJtU1Z0XzVPbmdyRHRRWlc5RG5GYU5uSk1ySnlGRDl3OTlvZkIwcUpSaTlla1VoSjFlSnpmZnRHUjhKM1c1M0h3clNBZjNn?oc=5",
       "category": "Industry News"
-    },
-    {
-      "id": "en-1794277642885-5",
-      "title": "Microsoft, Oracle, SAP considered 'AI winners' among software companies: Oppenheimer (MSFT:NASDAQ) - Seeking Alpha",
-      "excerpt": "Microsoft, Oracle, SAP considered 'AI winners' among software companies: Oppenheimer (MSFT:NASDAQ)  Seeking Alpha",
-      "date": "2026-11-09",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUw3cXRyR2pWU2hkLTVEMlJsRlNaSGZIZWpXRUg1UjVEbjAwY0RjWTlJM291UmJBaUFCaUxsQURYNFVWcUxpWHhaM1gxdnlIQUl0TUNqYWRTSWVOSmQ1OHozd200dXJOUUpuZTY4eG12bkhvV3laZlAwX29GTzl4bEJFeGNQaE5OZEVSbkhwRkFZNzNaX1h2U3VrazlZMFZreVJVRkp3dkZoaTVRbWh1SF9oN3M?oc=5",
-      "category": "Industry News"
     }
   ],
   "ko": [
     {
-      "id": "ko-1796790375466-0",
+      "id": "ko-1796891962702-0",
+      "title": "오라클 \"AI 시대 데이터가 우선…기업용 AI 신뢰성 높인다\" - 지디넷코리아",
+      "excerpt": "오라클 \"AI 시대 데이터가 우선…기업용 AI 신뢰성 높인다\"  지디넷코리아",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzRE5fWl9DSDM2enZ5ZVM2MlFYWUQ2RTlzMVdBR3Z0bW40MEpYa0k1dUJOeUl5MHYtYThVZGVncTJwNVM0enZkQ0NnMGM0MG1ETTY1My1n?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "ko-1796891962702-1",
+      "title": "AI가 만든 보안 공백 AI로 막는다…오라클이 제시한 `데이터 중심 보안` - 디지털데일리",
+      "excerpt": "AI가 만든 보안 공백 AI로 막는다…오라클이 제시한 `데이터 중심 보안`  디지털데일리",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UU0FEYkl1OWRyM1gwaG9lNUxrVWdtTGlnd3RWa2hUaWVrUXM3ZE95N0hBRG1mR2xsZzNyYmllU2JiSHVPNXlZV0VIdVhacFRfWEZ1X0l4b3N4dTFyX3pHUlNnRHU?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "ko-1796891962702-2",
       "title": "오라클 신용위험 최고치…'오픈AI 리스크' 채권시장 번졌다 - 블로터",
       "excerpt": "오라클 신용위험 최고치…'오픈AI 리스크' 채권시장 번졌다  블로터",
       "date": "2026-12-07",
@@ -795,7 +843,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1796790375466-1",
+      "id": "ko-1796891962702-3",
       "title": "오라클 유동성 우려 과도…단기 충격 흡수 여력 평가 '신뢰'-캔터 피츠제럴드, - 이데일리",
       "excerpt": "오라클 유동성 우려 과도…단기 충격 흡수 여력 평가 '신뢰'-캔터 피츠제럴드,  이데일리",
       "date": "2026-12-07",
@@ -1024,22 +1072,6 @@
       "excerpt": "오라클, 슈퍼캣 게임 3종 클라우드 전환 지원…운영 비용 절감  지디넷코리아",
       "date": "2026-11-10",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00MTVxeVJJLUIwZWdHbDdScXktTjBmemFxdl9pRVRTZ3R3MlV4TjFCQVJZeDVrdjR2Q1NTZHpuT0UtaGRldW9fZVpNZGVFSXJoWF9FTkx3?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "ko-1794530861856-3",
-      "title": "오라클 “OCI는 어떤 국가와 규모의 소버린 AI도 지원” - 바이라인네트워크",
-      "excerpt": "오라클 “OCI는 어떤 국가와 규모의 소버린 AI도 지원”  바이라인네트워크",
-      "date": "2026-11-09",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TWUpTMUt5ZzA5MEpPeGlzbGgwWkZsb09aMzNDMnNsU3U2OU1fY0VaeENuYm1tOUV6LVNqdTdIT0VSeUJiMlVFUmFtbEJXUQ?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "ko-1794699015367-5",
-      "title": "오라클 주가 $116.50, 마이크로소프트 AI 클라우드 임대 종료 후… 강세 $130 약세 $106 - FinanceFeeds",
-      "excerpt": "오라클 주가 $116.50, 마이크로소프트 AI 클라우드 임대 종료 후… 강세 $130 약세 $106  FinanceFeeds",
-      "date": "2026-11-09",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGhsY0JVZnNEZFNLMFBPUmU4aG5UcjNIbDZMZTl4QWZ0WXVPTlpyWWZBcXZVRFZjVnZsLVdfYVJ1dWZ4dkJydURkUmxFUThmTXBtdUw5MEpyalA0Uk9xOVZFOVV0TmpRek5UWWpJc2NFbHNMQl8zaDUxNVdzVWdaNjl2aw?oc=5",
       "category": "Industry News"
     }
   ]
