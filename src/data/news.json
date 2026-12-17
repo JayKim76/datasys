@@ -1,7 +1,23 @@
 {
   "en": [
     {
-      "id": "en-1797469964423-0",
+      "id": "en-1797549340925-0",
+      "title": "Secure your mission-critical Oracle workloads by migrating to Oracle Multicloud AI Database - Oracle Blogs",
+      "excerpt": "Secure your mission-critical Oracle workloads by migrating to Oracle Multicloud AI Database  Oracle Blogs",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1VmUEJYZUExMkthT1lJejltMXdTdTlQdmpCRExoUmpTMVNYM3RVZzNpdFc5NTJsbVNYcmhPV1VZRS1sLVE1TDdsdjRtZlpEdkNiTXNYUTVTamp2eVVtdmxwM3h3YW5KRWF1R0NCeGFvX240bXY1dWtkWHE1bS1Qck1HR1ZtZUl1a2hYTnM1Ymd2WFNEOXc?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1797549340925-2",
+      "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex - The Next Platform",
+      "excerpt": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex  The Next Platform",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlsWjl3NzROSFpEdUlUZHlfN1Q3cGdJTWt1Z3dPTmcxWGJGSGphamkzcmRlOFNQdEQ0MHR6VlFHM0VXM1dZRHFBMlpiUjdDZ2laZFBwdnJZeDc0TTBTQ0FKMmdkS3F2eHNtaGswOVo3M1FJdUZJdzgzbkJrSEdVNGY0dnFWdXJ0SXptLUFkVzNhTC1tWUd4aXktYVB5c0FLeVg0Unh0WUhfV1U4cWEtNlpEbzluQQ?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1797549340925-4",
       "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI - Google Cloud",
       "excerpt": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI  Google Cloud",
       "date": "2026-12-16",
@@ -9,7 +25,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797469964423-1",
+      "id": "en-1797549340925-5",
       "title": "Oracle simplifies AI pricing in customer adoption drive - IT Pro",
       "excerpt": "Oracle simplifies AI pricing in customer adoption drive  IT Pro",
       "date": "2026-12-16",
@@ -33,7 +49,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797469964423-4",
+      "id": "en-1797549340925-3",
       "title": "Oracle's free cash flow sinks, as cloud sales rise - Axios",
       "excerpt": "Oracle's free cash flow sinks, as cloud sales rise  Axios",
       "date": "2026-12-15",
@@ -73,7 +89,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797469964423-3",
+      "id": "en-1797549340925-1",
       "title": "Oracle AI cloud backlog takes a hit from US chip restrictions - The Register",
       "excerpt": "Oracle AI cloud backlog takes a hit from US chip restrictions  The Register",
       "date": "2026-12-15",
@@ -827,7 +843,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797469964912-4",
+      "id": "ko-1797549341347-3",
       "title": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷",
       "excerpt": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷",
       "date": "2026-12-16",
@@ -835,7 +851,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797469964912-5",
+      "id": "ko-1797549341347-1",
       "title": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속 - 지디넷코리아",
       "excerpt": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속  지디넷코리아",
       "date": "2026-12-16",
@@ -843,7 +859,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797469964912-2",
+      "id": "ko-1797549341347-4",
       "title": "[오라클]오라클, 클라우드 매출 80% 증가…AI 인프라 사업이 실적을 바꾸고 있다 (2027년_2Q) - 네이버 프리미엄콘텐츠",
       "excerpt": "[오라클]오라클, 클라우드 매출 80% 증가…AI 인프라 사업이 실적을 바꾸고 있다 (2027년_2Q)  네이버 프리미엄콘텐츠",
       "date": "2026-12-16",
@@ -859,7 +875,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797469964912-0",
+      "id": "ko-1797549341347-0",
       "title": "오라클, AI·클라우드 서비스 구매 모델 통합…기업 AI 도입 가속화 - 헬로티",
       "excerpt": "오라클, AI·클라우드 서비스 구매 모델 통합…기업 AI 도입 가속화  헬로티",
       "date": "2026-12-16",
@@ -867,7 +883,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797469964912-1",
+      "id": "ko-1797549341347-5",
       "title": "오라클, ‘클라우드 유니버설 크레딧’ 발표…단일 계약으로 기업 AI 도입 가속 - 메트로신문",
       "excerpt": "오라클, ‘클라우드 유니버설 크레딧’ 발표…단일 계약으로 기업 AI 도입 가속  메트로신문",
       "date": "2026-12-16",
@@ -883,7 +899,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797346297253-1",
+      "id": "ko-1797549341347-2",
       "title": "AI 인프라 수요 폭발에 오라클 클라우드 인프라 매출 146% 급증…구글·메타 등과 420억달러 신규 계약 - 인공지능신문",
       "excerpt": "AI 인프라 수요 폭발에 오라클 클라우드 인프라 매출 146% 급증…구글·메타 등과 420억달러 신규 계약  인공지능신문",
       "date": "2026-12-15",
