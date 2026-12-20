@@ -1,6 +1,22 @@
 {
   "en": [
     {
+      "id": "en-1797807430279-2",
+      "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - Nasdaq",
+      "excerpt": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy  Nasdaq",
+      "date": "2026-12-20",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXBkZ3I0SFVvOEU3TEZvZEVyTktXalJSaGo2WkNNbWI1Q2psYi1KZE9UcXU5LXBBbjBFSmg4Y0tLaHpPY29HcHlxTm9XRjB3bDJLNTV3d2d1dlRQMWZYU20wd3JQRkdHajFGbTNobkN6RVpvaktveTdwbDNEQVp3RXYySF9FQWpSVS1DTlpUYzhZc3duakEzUTFDbHUxRkdWb1J0Y25qeDZaTUxlU0JnWWNVQnJtenBqT2l5YUxR?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1797807430279-4",
+      "title": "Why Oracle co-developed fault-reporting optics with Credo for its AI data centers - MarketScale",
+      "excerpt": "Why Oracle co-developed fault-reporting optics with Credo for its AI data centers  MarketScale",
+      "date": "2026-12-20",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbmM1cDY2d1cxblI1ZnlUbHZHTlR1RVh4N3NERXREYjYxdm50R2piM0lURUtPN2xuUGV2Uk1MSnNndUNQSTRPMEtnQm8yeDBmM0JGNm1kTDJYblpGenQwZFR2ZDNmcENYVnhWOUtsMEEzdmp5eGJ0T25oMjNGMFhZTEVOajJLd3RQN3UtNDI5ZTY2ZUNaWUJ3bFlfTE56OWJMSzFvT3JvMVBCTllwMGdISzNDZXdHa202Y3dhX3dmeERPNmNtV0VLXzhwdzJpTVp4RFpvRzQzZ3lCelBl?oc=5",
+      "category": "Industry News"
+    },
+    {
       "id": "en-1797719969674-0",
       "title": "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai - Oracle Blogs",
       "excerpt": "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai  Oracle Blogs",
@@ -49,7 +65,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797635660549-4",
+      "id": "en-1797807430279-3",
       "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI - Google Cloud",
       "excerpt": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI  Google Cloud",
       "date": "2026-12-16",
@@ -57,7 +73,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797719969674-2",
+      "id": "en-1797807430279-5",
       "title": "Oracle simplifies AI pricing in customer adoption drive - IT Pro",
       "excerpt": "Oracle simplifies AI pricing in customer adoption drive  IT Pro",
       "date": "2026-12-16",
@@ -121,7 +137,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797719969674-1",
+      "id": "en-1797807430279-1",
       "title": "Oracle AI cloud backlog takes a hit from US chip restrictions - The Register",
       "excerpt": "Oracle AI cloud backlog takes a hit from US chip restrictions  The Register",
       "date": "2026-12-15",
@@ -193,7 +209,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797346296814-0",
+      "id": "en-1797807430279-0",
       "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
       "excerpt": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion  Oracle - Investor Relations",
       "date": "2026-12-14",
@@ -775,43 +791,11 @@
       "date": "2026-11-20",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGdlS3Q0VGtNUWoyMkZ0MF8yVGN0SGdnRmhlOEZ2aGlueWNRQ1ZxdlQzbDgzQ0RJVEdZTnZQcllGaV9rbVF2OEdQR0dGVEZrVFBWTzhIdXUyTkZTdlpyWThtR2xhSDJ4RVk4bGc5LThjNVN5WHdBWWNyZkllTmRadmEyZ2lVYnl0T3Y0NjVjU1VJLXQxTU5MbFduY0I4LTFka2h5ZTlOYU9iVk5NZHc?oc=5",
       "category": "Industry News"
-    },
-    {
-      "id": "en-1795138523107-0",
-      "title": "Explore the Oracle Analytics November 2026 Update - Oracle Blogs",
-      "excerpt": "Explore the Oracle Analytics November 2026 Update  Oracle Blogs",
-      "date": "2026-11-19",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0ttTG9Jd2hacDQzXzV2ZERnZUJXbHN4ZWY1WHdYU2xJODVvVzYyRnRKU2F3dy0wZG1wNERNWWNXamJfNEo3dnI1eEJqZ2Nna0tobzlLT0tUNG9memo1V2daWHNEN3NGZzZkbklBeXFrQ0tMS1dZYnJfeVF4TUFwclFFWlcxdXNkMF9uNg?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1795138523107-1",
-      "title": "Oracle’s OCI Growth Strategy: Winning AI Customers Through Performance, Innovation and Infrastructure Scale - Cloud Wars",
-      "excerpt": "Oracle’s OCI Growth Strategy: Winning AI Customers Through Performance, Innovation and Infrastructure Scale  Cloud Wars",
-      "date": "2026-11-19",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNXzFQSFFTakRQek1JcDRnWDNNZzhGczYzWldvemF5VFlVeURaYllkMWhxdjcyVlQzajA1Y1o5d2syRHdua2Z6TFdJMHB0dHhCcjdtaDY3RVNlcWptZ1E3cXJ2bHRTLVNBYzlyem9NV041ZThpc1ZuR2Z6elMwVVVvMm9RblFoeWI3Qnl0YTJ2YXNmc2ZhejRlS21zWVRVcDZsUnV0V2szVTRncTJUUkx6anFQcW9JZ1QzVGd5TGNBREZPc25MM0VJX2JsYllxN095VDJoQ0JrM3dvanQzYm0xS1JWbw?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1795138523107-2",
-      "title": "Oracle adds AI agents for multi-step business analysis to Analytics Cloud - Superpower Daily",
-      "excerpt": "Oracle adds AI agents for multi-step business analysis to Analytics Cloud  Superpower Daily",
-      "date": "2026-11-19",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEs4eEhFS3RyYWtnSmdWTUdKQnFnc2NlT2R3UWJXWHkwam9SWEtwcnh6OUJIWm1tZUhkenNYTkt3NkVQS3RxdWU1UGllUDdVd003SFZqWDNfMnVQaUprRkcteVhGXzVzYVZWYlEyR3BLWjZZYWpvU1JKclQ0R2dxNUFfbW9UZHYtQUIzaVptb003em5pdWZJdllDYkE2X3ctaEVJTzJuVlJaaHM?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1795138523107-3",
-      "title": "A ‘signal’ to government contractors: House panel grills Oracle execs on VA EHRM, AI, data - FedScoop",
-      "excerpt": "A ‘signal’ to government contractors: House panel grills Oracle execs on VA EHRM, AI, data  FedScoop",
-      "date": "2026-11-19",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUeDlBY183d2VkaHBNRzZEQmR5Sm0ydlBnbHk2cnN5VTJEak1HVFNPWHBmWGZsVVVFVG5GVDd0QU9qd19pOHJKY3JDSnZZOWtyajQxc1ZkM2dEVnUzTVU5N01QajdUWmlBbm9lenJVMVNwTWM?oc=5",
-      "category": "Industry News"
     }
   ],
   "ko": [
     {
-      "id": "ko-1797719970090-4",
+      "id": "ko-1797807430723-1",
       "title": "굿어스데이터, 오라클 AI로 병원 업무 혁신 지원 - 정보통신신문",
       "excerpt": "굿어스데이터, 오라클 AI로 병원 업무 혁신 지원  정보통신신문",
       "date": "2026-12-18",
@@ -835,7 +819,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797719970090-2",
+      "id": "ko-1797807430723-4",
       "title": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷",
       "excerpt": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷",
       "date": "2026-12-16",
@@ -843,7 +827,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797719970090-1",
+      "id": "ko-1797807430723-2",
       "title": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속 - 지디넷코리아",
       "excerpt": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속  지디넷코리아",
       "date": "2026-12-16",
@@ -851,7 +835,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797549341347-4",
+      "id": "ko-1797807430723-5",
       "title": "[오라클]오라클, 클라우드 매출 80% 증가…AI 인프라 사업이 실적을 바꾸고 있다 (2027년_2Q) - 네이버 프리미엄콘텐츠",
       "excerpt": "[오라클]오라클, 클라우드 매출 80% 증가…AI 인프라 사업이 실적을 바꾸고 있다 (2027년_2Q)  네이버 프리미엄콘텐츠",
       "date": "2026-12-16",
@@ -867,7 +851,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797719970090-0",
+      "id": "ko-1797807430723-0",
       "title": "오라클, AI·클라우드 서비스 구매 모델 통합…기업 AI 도입 가속화 - 헬로티",
       "excerpt": "오라클, AI·클라우드 서비스 구매 모델 통합…기업 AI 도입 가속화  헬로티",
       "date": "2026-12-16",
@@ -875,7 +859,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1797719970090-3",
+      "id": "ko-1797807430723-3",
       "title": "오라클, ‘클라우드 유니버설 크레딧’ 발표…단일 계약으로 기업 AI 도입 가속 - 메트로신문",
       "excerpt": "오라클, ‘클라우드 유니버설 크레딧’ 발표…단일 계약으로 기업 AI 도입 가속  메트로신문",
       "date": "2026-12-16",
@@ -1136,14 +1120,6 @@
       "excerpt": "오라클(ORCL) 매출 30% 뛰는데 주가 65% 증발  코인리더스",
       "date": "2026-11-20",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2SG1oSHQ3em53V3Bpel9JT04xdTRTT2FaOGt4WVdKSWtqcmdMbGZYb1JsQXktaGtyZDd0eW9FWTVIVFFsTFVSMU5n?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "ko-1795305567261-0",
-      "title": "AI 기업 '부도 위험'에 베팅하는 ETF 등장…코어위브·오라클 겨냥 - 머니투데이 - 머니투데이",
-      "excerpt": "AI 기업 '부도 위험'에 베팅하는 ETF 등장…코어위브·오라클 겨냥 - 머니투데이  머니투데이",
-      "date": "2026-11-19",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdUM0NUJ0a2dteElkcWV6WC1JZFNfR2xOSUNFUTBtZjFlZWRRQUE3V1dkWnlKY2huMXVGcjk0MnRydVlRVzhXN2RLSXUwS3owTWp6bmVEa0FWQ2x2Z09HaDF3NTFaMTBZek83ME9R0gFuQVVfeXFMTWt1QzQ1QnRrZ214SWRxZXpYLUlkU19HbE5JQ0VRMG1mMWVlZFFBQTdXV2RaeUpjaG4xdUZyOTQydHJ1WVFXOFc3ZEtJdTBLejBNanpuZURrQVZDbHZnT0doMXc1MVoxMFl6TzcwT1E?oc=5",
       "category": "Industry News"
     }
   ]
