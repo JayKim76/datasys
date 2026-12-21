@@ -9,11 +9,11 @@ function getLocale(request: NextRequest): string | undefined {
     const negotiatorHeaders: Record<string, string> = {};
     request.headers.forEach((value, key) => (negotiatorHeaders[key] = value));
 
-    // @ts-ignore locales are readonly
+    // @ts-expect-error locales are readonly
     const locales: string[] = i18n.locales;
 
     // Use negotiator and intl-localematcher to get best locale
-    let languages = new Negotiator({ headers: negotiatorHeaders }).languages(
+    const languages = new Negotiator({ headers: negotiatorHeaders }).languages(
         locales
     );
 
@@ -22,54 +22,70 @@ function getLocale(request: NextRequest): string | undefined {
     return locale;
 }
 
+function unauthorizedResponse() {
+    return new NextResponse('Auth Required', {
+        status: 401,
+        headers: { 'WWW-Authenticate': 'Basic realm="Secure Area"' },
+    });
+}
+
 export function middleware(request: NextRequest) {
     const pathname = request.nextUrl.pathname;
+
+    // Basic Auth for Admin
+    if (pathname.includes('/admin')) {
+        const adminUser = process.env.ADMIN_USER;
+        const adminPassword = process.env.ADMIN_PASSWORD;
+
+        // Fail closed: without configured credentials, never fall back to a default password.
+        if (!adminUser || !adminPassword) {
+            console.error('ADMIN_USER / ADMIN_PASSWORD are not configured. /admin is disabled.');
+            return new NextResponse('Service Unavailable', {
+                status: 503,
+                headers: { 'Cache-Control': 'no-store' },
+            });
+        }
+
+        const basicAuth = request.headers.get('authorization');
+        if (!basicAuth || !basicAuth.startsWith('Basic ')) {
+            return unauthorizedResponse();
+        }
+
+        let decoded = '';
+        try {
+            decoded = atob(basicAuth.slice('Basic '.length).trim());
+        } catch {
+            return unauthorizedResponse();
+        }
+
+        const separatorIndex = decoded.indexOf(':');
+        const user = separatorIndex >= 0 ? decoded.slice(0, separatorIndex) : '';
+        const pwd = separatorIndex >= 0 ? decoded.slice(separatorIndex + 1) : '';
+
+        if (user !== adminUser || pwd !== adminPassword) {
+            return unauthorizedResponse();
+        }
+        // authorized: proceed to locale check
+    }
+
+    // Metadata routes (robots.txt / sitemap.xml) and static files must pass through untouched.
+    if (
+        pathname === '/robots.txt' ||
+        pathname === '/sitemap.xml' ||
+        pathname.startsWith('/_next') ||
+        pathname.startsWith('/api') ||
+        /\.[^/]+$/.test(pathname) // file extension (e.g. .svg, .png)
+    ) {
+        return NextResponse.next();
+    }
 
     // Check if there is any supported locale in the pathname
     const pathnameIsMissingLocale = i18n.locales.every(
         (locale) => !pathname.startsWith(`/${locale}/`) && pathname !== `/${locale}`
     );
 
-    // Basic Auth for Admin
-    if (pathname.includes('/admin')) {
-        const basicAuth = request.headers.get('authorization');
-
-        if (basicAuth) {
-            const authValue = basicAuth.split(' ')[1];
-            const [user, pwd] = atob(authValue).split(':');
-
-            // Default credentials: admin / password123
-            // In production, use environment variables
-            const adminUser = process.env.ADMIN_USER || 'admin';
-            const adminPassword = process.env.ADMIN_PASSWORD || 'password123';
-
-            if (user === adminUser && pwd === adminPassword) {
-                // extend lock: authorized, proceed to locale check
-            } else {
-                return new NextResponse('Auth Required', {
-                    status: 401,
-                    headers: { 'WWW-Authenticate': 'Basic realm="Secure Area"' },
-                });
-            }
-        } else {
-            return new NextResponse('Auth Required', {
-                status: 401,
-                headers: { 'WWW-Authenticate': 'Basic realm="Secure Area"' },
-            });
-        }
-    }
-
-    // Redirect if there is no locale and path is not an asset/api
+    // Redirect if there is no locale
     if (pathnameIsMissingLocale) {
-        // Exclude next internal files and assets
-        if (
-            pathname.startsWith('/_next') ||
-            pathname.startsWith('/api') ||
-            pathname.includes('.') // file extension (e.g. .svg, .png)
-        ) {
-            return;
-        }
-
         const locale = getLocale(request);
 
         // e.g. incoming request is /products
@@ -84,6 +100,6 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-    // Matcher ignoring `/_next/` and `/api/`
-    matcher: ['/((?!api|_next/static|_next/image|favicon.ico).*)'],
+    // Matcher ignoring `/_next/` and `/api/`, plus metadata routes
+    matcher: ['/((?!api|_next/static|_next/image|favicon.ico|robots\\.txt|sitemap\\.xml).*)'],
 };
