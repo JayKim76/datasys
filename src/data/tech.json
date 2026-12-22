@@ -1,11 +1,11 @@
 {
   "en": [
     {
-      "id": "auto-1770581765095",
-      "title": "[KR] 오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가 - 아이티데일리",
-      "slug": "auto-1770581765095",
-      "summary": "(Korean Article) 오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가  아이티데일리",
-      "content": "## 1. 개요\n오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가  아이티데일리\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가 - 아이티데일리](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oUVZEMXk1NTZ5NmhVd1ZYYzBPdW1mNnJRQjZMcFllWGEzR1ZzenFhU3l0THBtbURIcnRwdDZKZ29HQ1BJdWN5ZUdUMk9FeWFHT2RhbzFiNWhVbG5JaWNZVUFxTlhtcFU?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "id": "auto-1797904549026-0",
+      "title": "[KR] [미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계' - CEO Economy",
+      "slug": "auto-1797904549026-0",
+      "summary": "(Korean Article) [미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계'  CEO Economy",
+      "content": "## 1. 개요\n[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계'  CEO Economy\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계' - CEO Economy](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aWTRjREU2Y1BCaWtFWmF1Qldza0hXbWhZdE11NS1MN1hTTXpQTC04WElXckpiQUZkQ01PYjZ6QVFYblU4dXk0cl9Zd19FMTRlZ1dzVXFlR1ZPampNbjR2SjNmcW9ndw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
       "category": "Database News",
       "tags": [
         "Oracle",
@@ -15,16 +15,89 @@
       "db_version": "19c/23c",
       "os": "Linux",
       "source_type": "rss_auto",
-      "source_raw_data_id": "CBMiZ0FVX3lxTE5oUVZEMXk1NTZ5NmhVd1ZYYzBPdW1mNnJRQjZMcFllWGEzR1ZzenFhU3l0THBtbURIcnRwdDZKZ29HQ1BJdWN5ZUdUMk9FeWFHT2RhbzFiNWhVbG5JaWNZVUFxTlhtcFU"
+      "source_raw_data_id": "CBMiZkFVX3lxTE5aWTRjREU2Y1BCaWtFWmF1Qldza0hXbWhZdE11NS1MN1hTTXpQTC04WElXckpiQUZkQ01PYjZ6QVFYblU4dXk0cl9Zd19FMTRlZ1dzVXFlR1ZPampNbjR2SjNmcW9ndw",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "auto-1797904549026-1",
+      "title": "[KR] 오라클, 가치 70% 증발…AI 첫 희생자? - BeInCrypto",
+      "slug": "auto-1797904549026-1",
+      "summary": "(Korean Article) 오라클, 가치 70% 증발…AI 첫 희생자?  BeInCrypto",
+      "content": "## 1. 개요\n오라클, 가치 70% 증발…AI 첫 희생자?  BeInCrypto\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 가치 70% 증발…AI 첫 희생자? - BeInCrypto](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSWxTdE5DenBtVlhxMVd5YW4yMkNUaEFsUjN3SDB6ZWdUdXZCRGRTTTVHTzFWejFhMnZ6Z3FIdTVhZHR6Ykc0bGJYTG5LLTN5SDJwUV9MNVd0V2JNM2JFa1N1bjdjcDg?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiZ0FVX3lxTFBfSWxTdE5DenBtVlhxMVd5YW4yMkNUaEFsUjN3SDB6ZWdUdXZCRGRTTTVHTzFWejFhMnZ6Z3FIdTVhZHR6Ykc0bGJYTG5LLTN5SDJwUV9MNVd0V2JNM2JFa1N1bjdjcDg",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "auto-1797904549026-2",
+      "title": "[KR] 굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원 - 지디넷코리아",
+      "slug": "auto-1797904549026-2",
+      "summary": "(Korean Article) 굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원  지디넷코리아",
+      "content": "## 1. 개요\n굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원  지디넷코리아\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wMzBJd1NjMnYtUzFEeUJ2UG5zbGl3cEV4aUVjcHlILTlzeWVZUDNoRVBteGlRQUlmRDU3Qm5lWVc1YW5YQTQ4Mzl2TjlhTEMwaUxvUEtn?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiVkFVX3lxTE5wMzBJd1NjMnYtUzFEeUJ2UG5zbGl3cEV4aUVjcHlILTlzeWVZUDNoRVBteGlRQUlmRDU3Qm5lWVc1YW5YQTQ4Mzl2TjlhTEMwaUxvUEtn",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-1797904549026-3",
+      "title": "[KR] [오피니언] AI 시대, 데이터 보안 경계 다시 설계하라 - 데이터넷",
+      "slug": "auto-1797904549026-3",
+      "summary": "(Korean Article) [오피니언] AI 시대, 데이터 보안 경계 다시 설계하라  데이터넷",
+      "content": "## 1. 개요\n[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라  데이터넷\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라 - 데이터넷](https://news.google.com/rss/articles/CBMibEFVX3lxTE03N1YxZWR1NkJjSHBGcHZfNXFvMnJhWWI5QlBGekw5N2tYQldzTUdNd2xQLTZYMnFGQS04WXJyTnVWQVdJWkhpdUR2Tno3amFRNWNqWGtvc2JUNUNPVm1HMm5pR3lUXzVLak43cw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMibEFVX3lxTE03N1YxZWR1NkJjSHBGcHZfNXFvMnJhWWI5QlBGekw5N2tYQldzTUdNd2xQLTZYMnFGQS04WXJyTnVWQVdJWkhpdUR2Tno3amFRNWNqWGtvc2JUNUNPVm1HMm5pR3lUXzVLak43cw",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-1797904549026-4",
+      "title": "[KR] 221조원 오라클 데이터센터 프로젝트에 중대 이정표 - 한국경제TV",
+      "slug": "auto-1797904549026-4",
+      "summary": "(Korean Article) 221조원 오라클 데이터센터 프로젝트에 중대 이정표  한국경제TV",
+      "content": "## 1. 개요\n221조원 오라클 데이터센터 프로젝트에 중대 이정표  한국경제TV\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [221조원 오라클 데이터센터 프로젝트에 중대 이정표 - 한국경제TV](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2diUWNEd1lUbjJZc0M1dWZMWWsybWJSRDR1TGZ3YlhySVd6aXZsTnkwTHFNYmVIdzJ4c1pFc21raUpKWEduQjBHekxiRGRsMUNUNTZfTTB0QmlYMHZJMUVrckJrSUQxRUtfMWlWb1AtdEw1VDJ2RG5vU19BUTV3cA?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMigAFBVV95cUxOR2diUWNEd1lUbjJZc0M1dWZMWWsybWJSRDR1TGZ3YlhySVd6aXZsTnkwTHFNYmVIdzJ4c1pFc21raUpKWEduQjBHekxiRGRsMUNUNTZfTTB0QmlYMHZJMUVrckJrSUQxRUtfMWlWb1AtdEw1VDJ2RG5vU19BUTV3cA",
+      "date": "2026-12-18"
     }
   ],
   "ko": [
     {
-      "id": "auto-1770581765095",
-      "title": "오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가 - 아이티데일리",
-      "slug": "auto-1770581765095",
-      "summary": "오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가  아이티데일리",
-      "content": "## 1. 개요\n오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가  아이티데일리\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 멀티클라우드 DB 서비스에 AI 신기능 및 파트너 프로그램 추가 - 아이티데일리](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oUVZEMXk1NTZ5NmhVd1ZYYzBPdW1mNnJRQjZMcFllWGEzR1ZzenFhU3l0THBtbURIcnRwdDZKZ29HQ1BJdWN5ZUdUMk9FeWFHT2RhbzFiNWhVbG5JaWNZVUFxTlhtcFU?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "id": "auto-1797904549026-0",
+      "title": "[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계' - CEO Economy",
+      "slug": "auto-1797904549026-0",
+      "summary": "[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계'  CEO Economy",
+      "content": "## 1. 개요\n[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계'  CEO Economy\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [[미국주식 분석] 오라클 클라우드 매출 146%↑, 나흘 연속 반등에도 FCF -244억 달러 '버블 경계' - CEO Economy](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aWTRjREU2Y1BCaWtFWmF1Qldza0hXbWhZdE11NS1MN1hTTXpQTC04WElXckpiQUZkQ01PYjZ6QVFYblU4dXk0cl9Zd19FMTRlZ1dzVXFlR1ZPampNbjR2SjNmcW9ndw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
       "category": "Database News",
       "tags": [
         "Oracle",
@@ -34,7 +107,80 @@
       "db_version": "19c/23c",
       "os": "Linux",
       "source_type": "rss_auto",
-      "source_raw_data_id": "CBMiZ0FVX3lxTE5oUVZEMXk1NTZ5NmhVd1ZYYzBPdW1mNnJRQjZMcFllWGEzR1ZzenFhU3l0THBtbURIcnRwdDZKZ29HQ1BJdWN5ZUdUMk9FeWFHT2RhbzFiNWhVbG5JaWNZVUFxTlhtcFU"
+      "source_raw_data_id": "CBMiZkFVX3lxTE5aWTRjREU2Y1BCaWtFWmF1Qldza0hXbWhZdE11NS1MN1hTTXpQTC04WElXckpiQUZkQ01PYjZ6QVFYblU4dXk0cl9Zd19FMTRlZ1dzVXFlR1ZPampNbjR2SjNmcW9ndw",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "auto-1797904549026-1",
+      "title": "오라클, 가치 70% 증발…AI 첫 희생자? - BeInCrypto",
+      "slug": "auto-1797904549026-1",
+      "summary": "오라클, 가치 70% 증발…AI 첫 희생자?  BeInCrypto",
+      "content": "## 1. 개요\n오라클, 가치 70% 증발…AI 첫 희생자?  BeInCrypto\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 가치 70% 증발…AI 첫 희생자? - BeInCrypto](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSWxTdE5DenBtVlhxMVd5YW4yMkNUaEFsUjN3SDB6ZWdUdXZCRGRTTTVHTzFWejFhMnZ6Z3FIdTVhZHR6Ykc0bGJYTG5LLTN5SDJwUV9MNVd0V2JNM2JFa1N1bjdjcDg?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiZ0FVX3lxTFBfSWxTdE5DenBtVlhxMVd5YW4yMkNUaEFsUjN3SDB6ZWdUdXZCRGRTTTVHTzFWejFhMnZ6Z3FIdTVhZHR6Ykc0bGJYTG5LLTN5SDJwUV9MNVd0V2JNM2JFa1N1bjdjcDg",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "auto-1797904549026-2",
+      "title": "굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원 - 지디넷코리아",
+      "slug": "auto-1797904549026-2",
+      "summary": "굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원  지디넷코리아",
+      "content": "## 1. 개요\n굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원  지디넷코리아\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원 - 지디넷코리아](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wMzBJd1NjMnYtUzFEeUJ2UG5zbGl3cEV4aUVjcHlILTlzeWVZUDNoRVBteGlRQUlmRDU3Qm5lWVc1YW5YQTQ4Mzl2TjlhTEMwaUxvUEtn?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiVkFVX3lxTE5wMzBJd1NjMnYtUzFEeUJ2UG5zbGl3cEV4aUVjcHlILTlzeWVZUDNoRVBteGlRQUlmRDU3Qm5lWVc1YW5YQTQ4Mzl2TjlhTEMwaUxvUEtn",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-1797904549026-3",
+      "title": "[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라 - 데이터넷",
+      "slug": "auto-1797904549026-3",
+      "summary": "[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라  데이터넷",
+      "content": "## 1. 개요\n[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라  데이터넷\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라 - 데이터넷](https://news.google.com/rss/articles/CBMibEFVX3lxTE03N1YxZWR1NkJjSHBGcHZfNXFvMnJhWWI5QlBGekw5N2tYQldzTUdNd2xQLTZYMnFGQS04WXJyTnVWQVdJWkhpdUR2Tno3amFRNWNqWGtvc2JUNUNPVm1HMm5pR3lUXzVLak43cw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMibEFVX3lxTE03N1YxZWR1NkJjSHBGcHZfNXFvMnJhWWI5QlBGekw5N2tYQldzTUdNd2xQLTZYMnFGQS04WXJyTnVWQVdJWkhpdUR2Tno3amFRNWNqWGtvc2JUNUNPVm1HMm5pR3lUXzVLak43cw",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-1797904549026-4",
+      "title": "221조원 오라클 데이터센터 프로젝트에 중대 이정표 - 한국경제TV",
+      "slug": "auto-1797904549026-4",
+      "summary": "221조원 오라클 데이터센터 프로젝트에 중대 이정표  한국경제TV",
+      "content": "## 1. 개요\n221조원 오라클 데이터센터 프로젝트에 중대 이정표  한국경제TV\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [221조원 오라클 데이터센터 프로젝트에 중대 이정표 - 한국경제TV](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2diUWNEd1lUbjJZc0M1dWZMWWsybWJSRDR1TGZ3YlhySVd6aXZsTnkwTHFNYmVIdzJ4c1pFc21raUpKWEduQjBHekxiRGRsMUNUNTZfTTB0QmlYMHZJMUVrckJrSUQxRUtfMWlWb1AtdEw1VDJ2RG5vU19BUTV3cA?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMigAFBVV95cUxOR2diUWNEd1lUbjJZc0M1dWZMWWsybWJSRDR1TGZ3YlhySVd6aXZsTnkwTHFNYmVIdzJ4c1pFc21raUpKWEduQjBHekxiRGRsMUNUNTZfTTB0QmlYMHZJMUVrckJrSUQxRUtfMWlWb1AtdEw1VDJ2RG5vU19BUTV3cA",
+      "date": "2026-12-18"
     }
   ]
 }
