@@ -33,7 +33,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798070083245-2",
+      "id": "en-1798326845603-5",
       "title": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy? - Zacks Investment Research",
       "excerpt": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy?  Zacks Investment Research",
       "date": "2026-12-23",
@@ -41,7 +41,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798241877100-1",
+      "id": "en-1798326845603-0",
       "title": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy? - Yahoo Finance",
       "excerpt": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy?  Yahoo Finance",
       "date": "2026-12-23",
@@ -73,7 +73,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798241877100-5",
+      "id": "en-1798326845603-3",
       "title": "Oracle targets GCC cloud expansion, sovereign AI and enterprise adoption in 2027 - Computer Weekly",
       "excerpt": "Oracle targets GCC cloud expansion, sovereign AI and enterprise adoption in 2027  Computer Weekly",
       "date": "2026-12-22",
@@ -81,7 +81,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798241877100-3",
+      "id": "en-1798326845603-1",
       "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same. - WSJ",
       "excerpt": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.  WSJ",
       "date": "2026-12-22",
@@ -97,6 +97,14 @@
       "category": "Industry News"
     },
     {
+      "id": "en-1798326845603-4",
+      "title": "Oracle’s AI Business Is Booming. But Is It Creating Shareholder Value? - The Motley Fool",
+      "excerpt": "Oracle’s AI Business Is Booming. But Is It Creating Shareholder Value?  The Motley Fool",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0pkbkJvd0dfWExUazlsakxBTGJMQmxRNVZ0aFppSm9YNDBjdHYxeWVQdXBCZHJVcTNpUHlyd0hqc1B3ZGdmcnZFdnlycE9zLTFxRzJPX2RZYjBxR00wSmtxZzlsLW9DcHJtbzJuSXJtbkFFZFVVUkNfRHZ5MnRzWF9qamkwYXBZcGNZSHNtekFCLXFQa2VndGtVYkpMbVR1OXRwTzJYS2tscFpya1dhMQ?oc=5",
+      "category": "Industry News"
+    },
+    {
       "id": "en-1798156241019-2",
       "title": "What’s New in Oracle AI Agent Memory 26.11: Scaling to Billions of Memories - Oracle Blogs",
       "excerpt": "What’s New in Oracle AI Agent Memory 26.11: Scaling to Billions of Memories  Oracle Blogs",
@@ -105,7 +113,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798241877100-0",
+      "id": "en-1798326845603-2",
       "title": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz - Business Insider",
       "excerpt": "100-hour workweeks and a $263 billion gamble. Inside Oracle's AI blitz  Business Insider",
       "date": "2026-12-21",
@@ -743,33 +751,17 @@
       "date": "2026-11-26",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0NTeWs2Slp4RUlPcEw1bUI1bmtJNVhMOHR0VzM0V0dQT1V1R2hON2RHd2dtcS13bFptOGU5bWpMZUozVXJpX3o5X1ZNaHlXc1NTZ0JidjNMT3BEZWZMMFpzcWJfeXJtaFZERFZKRThjX3YyRm5IWkU2cWs4Um9rNjlrQllaUlVOUWozelNLRVFNd3RDU3FRZUJ1dHQ?oc=5",
       "category": "Industry News"
-    },
-    {
-      "id": "en-1796002918806-1",
-      "title": "Weekly Rundown: Waystar integrates into Google Cloud’s Gemini for healthcare; Oracle debuts AI agents for clinical trials - Fierce Healthcare",
-      "excerpt": "Weekly Rundown: Waystar integrates into Google Cloud’s Gemini for healthcare; Oracle debuts AI agents for clinical trials  Fierce Healthcare",
-      "date": "2026-11-25",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2NJV3VkUW8zTC1tY3ZUQ1RxMUZMUEtJNjd1WUtXbWlRdkxPNGRKQVNEdm9RMzl5T2JZOXB4MTY0OC1BNFo5LXpVeHRrd2IwTExya1pweVZ6QWtmb2FJd3Z4UWRFdVdmcG9mdDMxYk1Zdng1eEpaRC0tVkpJSkhGa0lScWg3SXhxTF92cHZwYlk3cms2NmFSc2Vmd0tMaTYxSGRoM3o1a0FBU1ZPclVMZmVuMEh3QXBkMlI2ZUN6cGtHMWNnanc?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1795746773700-5",
-      "title": "Nebius Plunges 12%, Oracle Sinks 8% as AI Cloud Selloff Deepens; IBM Rises 2%: Is IBM a Safer AI Play? - 24/7 Wall St.",
-      "excerpt": "Nebius Plunges 12%, Oracle Sinks 8% as AI Cloud Selloff Deepens; IBM Rises 2%: Is IBM a Safer AI Play?  24/7 Wall St.",
-      "date": "2026-11-25",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUtWZzJVV3FQQUdMYzRha3dlNFdyNjhCd1ZmLWtGVnVpSlpBbUlhQVFfODYwemR5SHdSVWJCd3hkanZGbHp6UXdxUFItQWo1bVF5TlQyenNRdUZ1THk1cHVwN243eVVJYzgwUTg0d0h6ZTRCR0I5bmtiekVpMDNhYU5jNmkyR19hcWtaMzNvOGNrOVA3YVAzT1BMNlNtSGlhMXZQeFJlb3NPYkRVUG9WOGt6ZmRfNXFkV3V1R0hsQWsyUXJZS192VTNsN2tWa002bzgwbm9B?oc=5",
-      "category": "Industry News"
-    },
-    {
-      "id": "en-1796002918807-5",
-      "title": "This May Be the Best Artificial Intelligence (AI) Stock to Buy in December (Hint: It’s Not Micron or Oracle) - The Motley Fool",
-      "excerpt": "This May Be the Best Artificial Intelligence (AI) Stock to Buy in December (Hint: It’s Not Micron or Oracle)  The Motley Fool",
-      "date": "2026-11-25",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVFdVTmtVV3gyTE9QMmtQYnlLU0k5a0xVN25OSVBLNXB4elN4NklRdkZBWW83QjF0dWdTMFZzRXhDazBWdzVuZkxkckxqeDk1TjVfYUZqams2YzRxVlY3eUh2cVNFdktQaDg0SmtWYk5BTlhXVkdKaUFVV0ViZDJmaHRMTE1FT1NaSUxwNEJCSHNXNlJiazBEMkt2eko3OHQ2aFFsa2JQSl8yS0RZNzVHZTQ2bkR0QmF5OVRBYUJlY1lqVHhpSTJGazRXd0lqMTE5SGNJOEs0b0p4bkRFZ0ZR?oc=5",
-      "category": "Industry News"
     }
   ],
   "ko": [
+    {
+      "id": "ko-1798326846065-0",
+      "title": "투자자들은 오라클(ORCL)의 클라우드 및 AI 성장에 어떻게 반응하고 있는가 - Simply Wall St",
+      "excerpt": "투자자들은 오라클(ORCL)의 클라우드 및 AI 성장에 어떻게 반응하고 있는가  Simply Wall St",
+      "date": "2026-12-26",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVW00Z28ySTN2ZTBzOXlSWS0wTkFVTC1nLWRUMVNGS0wyclduTmdQdTh6WFBySDhIUFVCdkQyNG96WXRXblBzUkRTVU11d005VE1kU0hTTlhoSFk2b3RoUWs4Z1VFYWxDeUFxQUo5SmJFd25uekRJQVVpY3RDVmRqNURYQUxqQ1NZZGfSAY8BQVVfeXFMUGdPRzFFaE5qWDEyOThUSlM2cmZjVE40akRhTzlUNEdfMXRORXFLVXF2WmFPOFo0YUdHMWVFSlBrdlZpMnJrNVZtZHdLQUItU0YwTERaZ2hYSFdURVZwbFFTQ19UQW1Jb2ZSX1AwZHZnaXdHMWhUY1lfdDVid0hDMFFyXzl6NHE3dDR5QVBsMms?oc=5",
+      "category": "Industry News"
+    },
     {
       "id": "ko-1797904549990-5",
       "title": "\"직원 90% 잘라도 돈 부족\"…오라클, 350조원 AI 승부수의 그늘 - 디지털투데이",
@@ -843,7 +835,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798241877500-0",
+      "id": "ko-1798326846065-1",
       "title": "오라클, AI 도입 가속 위한 새 구매 모델 '유니버설 크레딧' 공개 - 헬로티",
       "excerpt": "오라클, AI 도입 가속 위한 새 구매 모델 '유니버설 크레딧' 공개  헬로티",
       "date": "2026-12-16",
@@ -851,7 +843,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798241877500-3",
+      "id": "ko-1798326846065-4",
       "title": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷",
       "excerpt": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷",
       "date": "2026-12-16",
@@ -859,7 +851,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798241877500-2",
+      "id": "ko-1798326846065-3",
       "title": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속 - 지디넷코리아",
       "excerpt": "오라클, AI·클라우드 서비스 구매 체계 통합…기업 AI 도입 가속  지디넷코리아",
       "date": "2026-12-16",
@@ -907,7 +899,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798241877500-4",
+      "id": "ko-1798326846065-5",
       "title": "AI 인프라 수요 폭발에 오라클 클라우드 인프라 매출 146% 급증…구글·메타 등과 420억달러 신규 계약 - 인공지능신문",
       "excerpt": "AI 인프라 수요 폭발에 오라클 클라우드 인프라 매출 146% 급증…구글·메타 등과 420억달러 신규 계약  인공지능신문",
       "date": "2026-12-15",
@@ -931,7 +923,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798241877500-1",
+      "id": "ko-1798326846065-2",
       "title": "오라클, ‘오라클 클라우드 유니버설 크레딧’ 발표… 기업의 AI 도입 가속화 지원 - Oracle",
       "excerpt": "오라클, ‘오라클 클라우드 유니버설 크레딧’ 발표… 기업의 AI 도입 가속화 지원  Oracle",
       "date": "2026-12-15",
