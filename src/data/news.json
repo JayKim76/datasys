@@ -1,6 +1,22 @@
 {
   "en": [
     {
+      "id": "en-1798765253102-1",
+      "title": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure - Calcalist Tech",
+      "excerpt": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure  Calcalist Tech",
+      "date": "2026-12-31",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvbkIyNkJ5ME5qZ1U1aHhXVlFOYnRFNG5uWkMxRmRzaTRiRGk0Wnh1bHUtY2JobkJmTW8xUjl6NlVOaVlVc0syeHpoNXNidVR5SVFzQmJWQ3pqblE1SkFkcS1PdGZEaG8?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1798765253102-2",
+      "title": "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide - Investor's Business Daily",
+      "excerpt": "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide  Investor's Business Daily",
+      "date": "2026-12-31",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanp3OW94MC0tSHNhb0ZJUkJreGNiYnNpclRjTVJlYTVRY0xEOHhWVzZoWnZMdVZKVFFyTG1oRHVIUkw4S3NOV1l1RG02alZrbVhnOEVLcnlqWmZESFJON1FIWTA1cGVaYWUwWGNjSXVmMHp3SjlDdEtHUUx1SFktTmRn?oc=5",
+      "category": "Industry News"
+    },
+    {
       "id": "en-1798677869256-0",
       "title": "Strengthen Oracle Database Cryptography Today and Prepare for the April 2027 Release Update - Oracle Blogs",
       "excerpt": "Strengthen Oracle Database Cryptography Today and Prepare for the April 2027 Release Update  Oracle Blogs",
@@ -41,7 +57,15 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1798592423098-0",
+      "id": "en-1798765253102-0",
+      "title": "Oracle AI Database Assistant: Simplifying Enterprise Operations with AI in EM24ai - Oracle Blogs",
+      "excerpt": "Oracle AI Database Assistant: Simplifying Enterprise Operations with AI in EM24ai  Oracle Blogs",
+      "date": "2026-12-30",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa09aajNZR25weHI1RzE0eXB5ZVgxT1VWQWVVeldsRm8xYjVyMDBlNGh3NTEtdUZtS0dWTG5Tb29QSkRMM1lOVjUxLTgxRC1xdG85MWpOd2hSVWRUejVkTDJ0Z1pFUzI1NWw4MUVVd3VWbnE3VWZwTkN0VW91bVVLMG80bFBYVGxIWU8ycG1lT0xCa1ZaYUFDX010Q1d1d2RnbFVuem1jUnhUYlAyV2pQNFp1c2NSanpZYVBv?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "en-1798765253102-3",
       "title": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
       "excerpt": "Oracle Is Down 40% This Year as OpenAI Worries Weigh on AI Infrastructure Stocks. What Will It Take to Get ORCL Stock Back to $150?  24/7 Wall St.",
       "date": "2026-12-29",
@@ -385,7 +409,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797807430279-1",
+      "id": "en-1798765253102-4",
       "title": "Oracle AI cloud backlog takes a hit from US chip restrictions - The Register",
       "excerpt": "Oracle AI cloud backlog takes a hit from US chip restrictions  The Register",
       "date": "2026-12-15",
@@ -521,7 +545,7 @@
       "category": "Industry News"
     },
     {
-      "id": "en-1797238135099-2",
+      "id": "en-1798765253102-5",
       "title": "AI agents and trust: Oracle puts governance in the database - SiliconANGLE",
       "excerpt": "AI agents and trust: Oracle puts governance in the database  SiliconANGLE",
       "date": "2026-12-10",
@@ -803,7 +827,15 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798677869809-0",
+      "id": "ko-1798765253445-1",
+      "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나 - 지디넷코리아",
+      "excerpt": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나  지디넷코리아",
+      "date": "2026-12-31",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WW5qTUUwT3B2WDFVekZPaFZXd0xBNm9acGlRVWdMa3FVUHFKWEZGdFc5TGhLTDEtODNlbXUxakhfcDhGVS1XNW42SXZQLTFubFA2NDRn?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "ko-1798765253445-0",
       "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피 - 연합뉴스",
       "excerpt": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피  연합뉴스",
       "date": "2026-12-30",
@@ -819,7 +851,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798677869809-2",
+      "id": "ko-1798765253445-5",
       "title": "오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글로벌 비즈 브리핑] - SBS Biz",
       "excerpt": "오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글로벌 비즈 브리핑]  SBS Biz",
       "date": "2026-12-30",
@@ -827,7 +859,15 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798592423575-0",
+      "id": "ko-1798765253445-3",
+      "title": "오라클, 오픈AI 자체 AI칩 구매에 21조원 조달...엔비디아 의존도 낮춘다 - M이코노미뉴스",
+      "excerpt": "오라클, 오픈AI 자체 AI칩 구매에 21조원 조달...엔비디아 의존도 낮춘다  M이코노미뉴스",
+      "date": "2026-12-30",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00aTN6SHFsZVRBMHhHNWNqQmJ3QXVLai1OS3RESU11ODlZLThWSVJTQ01nZG5zLW9ZbWE1ZUs4U18tZ2ttTi15c0xuUUhYbGxsU2tLWl9NakRCbUV4c2xtVkppcktwcFU?oc=5",
+      "category": "Industry News"
+    },
+    {
+      "id": "ko-1798765253445-2",
       "title": "오라클, 오픈AI 자금 부담에 긴장…초대형 클라우드 계약 이행 능력 주목 - 제민일보",
       "excerpt": "오라클, 오픈AI 자금 부담에 긴장…초대형 클라우드 계약 이행 능력 주목  제민일보",
       "date": "2026-12-29",
@@ -859,7 +899,7 @@
       "category": "Industry News"
     },
     {
-      "id": "ko-1798592423575-2",
+      "id": "ko-1798765253445-4",
       "title": "'탈(脫)오라클' 넘어 AI 데이터 플랫폼으로…오픈소스 DB 4사, 韓 공략 강화 - 전자신문",
       "excerpt": "'탈(脫)오라클' 넘어 AI 데이터 플랫폼으로…오픈소스 DB 4사, 韓 공략 강화  전자신문",
       "date": "2026-12-27",
