@@ -1,6 +1,60 @@
 {
   "en": [
     {
+      "id": "auto-1798851577260-0",
+      "title": "[KR] 티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다 - 아이티비즈",
+      "slug": "auto-1798851577260-0",
+      "summary": "(Korean Article) 티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다  아이티비즈",
+      "content": "## 1. 개요\n티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다  아이티비즈\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다 - 아이티비즈](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iQVRmX3lMaGctWVo4YUJwN2Z3RXR5Sm4wVnBzVzZTZXFVV1RpXzZEQ1Q4SFVqeGthQmVpZm16YjQ4Wk12bHRTR2tuTDQ2LV9SbFZiVjNoc0NLUFRtNmtpS1JyZUo1Qjg?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiZ0FVX3lxTE1iQVRmX3lMaGctWVo4YUJwN2Z3RXR5Sm4wVnBzVzZTZXFVV1RpXzZEQ1Q4SFVqeGthQmVpZm16YjQ4Wk12bHRTR2tuTDQ2LV9SbFZiVjNoc0NLUFRtNmtpS1JyZUo1Qjg",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-1798851577260-1",
+      "title": "[KR] 오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷",
+      "slug": "auto-1798851577260-1",
+      "summary": "(Korean Article) 오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷",
+      "content": "## 1. 개요\n오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wekRjalpXa2plNFFFZ1gzYnowNVQ2dThvNm9qWHRQRHNnVVVaMUNTVDJBS0Nmanl5YXBTTVRFUFl5ajM4dFp1OW9EWXRXeUhmVFNnbWpaMWtQNm1FSXA1cTBCUUxOVTFXd1VBaw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMibEFVX3lxTE9wekRjalpXa2plNFFFZ1gzYnowNVQ2dThvNm9qWHRQRHNnVVVaMUNTVDJBS0Nmanl5YXBTTVRFUFl5ajM4dFp1OW9EWXRXeUhmVFNnbWpaMWtQNm1FSXA1cTBCUUxOVTFXd1VBaw",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-1798851577260-2",
+      "title": "[KR] 오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - KB Think",
+      "slug": "auto-1798851577260-2",
+      "summary": "(Korean Article) 오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)  KB Think",
+      "content": "## 1. 개요\n오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)  KB Think\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTFAzTV93TldUaEZZbV83bW12bnhUazNJaUJzekx0Sm51QWNRNVd2ZkZaSEdaTWk1eTJZRTJlSkF4S0NJNE1aMFIwVnhtMnl2NFB2T1ZsMVlvczhSaUhBS0hRamllckR3YlpCSFhaNURObVdndw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMickFVX3lxTFAzTV93TldUaEZZbV83bW12bnhUazNJaUJzekx0Sm51QWNRNVd2ZkZaSEdaTWk1eTJZRTJlSkF4S0NJNE1aMFIwVnhtMnl2NFB2T1ZsMVlvczhSaUhBS0hRamllckR3YlpCSFhaNURObVdndw",
+      "date": "2026-12-14"
+    },
+    {
       "id": "auto-1798765252338-0",
       "title": "[KR] AI 컴퓨팅부터 오라클까지…인젝티브 생태계 상승 호재 있나 - 핀포인트뉴스",
       "slug": "auto-1798765252338-0",
@@ -488,6 +542,60 @@
     }
   ],
   "ko": [
+    {
+      "id": "auto-1798851577260-0",
+      "title": "티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다 - 아이티비즈",
+      "slug": "auto-1798851577260-0",
+      "summary": "티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다  아이티비즈",
+      "content": "## 1. 개요\n티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다  아이티비즈\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [티오리, 24년 간 몰랐던 오라클 DB 보안 취약점 찾았다 - 아이티비즈](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iQVRmX3lMaGctWVo4YUJwN2Z3RXR5Sm4wVnBzVzZTZXFVV1RpXzZEQ1Q4SFVqeGthQmVpZm16YjQ4Wk12bHRTR2tuTDQ2LV9SbFZiVjNoc0NLUFRtNmtpS1JyZUo1Qjg?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMiZ0FVX3lxTE1iQVRmX3lMaGctWVo4YUJwN2Z3RXR5Sm4wVnBzVzZTZXFVV1RpXzZEQ1Q4SFVqeGthQmVpZm16YjQ4Wk12bHRTR2tuTDQ2LV9SbFZiVjNoc0NLUFRtNmtpS1JyZUo1Qjg",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-1798851577260-1",
+      "title": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷",
+      "slug": "auto-1798851577260-1",
+      "summary": "오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷",
+      "content": "## 1. 개요\n오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화  데이터넷\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, AI·클라우드 서비스 구매 모델 통합 ··· 기업 AI 도입 가속화 - 데이터넷](https://news.google.com/rss/articles/CBMibEFVX3lxTE9wekRjalpXa2plNFFFZ1gzYnowNVQ2dThvNm9qWHRQRHNnVVVaMUNTVDJBS0Nmanl5YXBTTVRFUFl5ajM4dFp1OW9EWXRXeUhmVFNnbWpaMWtQNm1FSXA1cTBCUUxOVTFXd1VBaw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMibEFVX3lxTE9wekRjalpXa2plNFFFZ1gzYnowNVQ2dThvNm9qWHRQRHNnVVVaMUNTVDJBS0Nmanl5YXBTTVRFUFl5ajM4dFp1OW9EWXRXeUhmVFNnbWpaMWtQNm1FSXA1cTBCUUxOVTFXd1VBaw",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-1798851577260-2",
+      "title": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - KB Think",
+      "slug": "auto-1798851577260-2",
+      "summary": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)  KB Think",
+      "content": "## 1. 개요\n오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보)  KB Think\n\n## 2. 기술 상세\n본 문서는 자동화된 시스템에 의해 [오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - KB Think](https://news.google.com/rss/articles/CBMickFVX3lxTFAzTV93TldUaEZZbV83bW12bnhUazNJaUJzekx0Sm51QWNRNVd2ZkZaSEdaTWk1eTJZRTJlSkF4S0NJNE1aMFIwVnhtMnl2NFB2T1ZsMVlvczhSaUhBS0hRamllckR3YlpCSFhaNURObVdndw?oc=5)에서 수집되었습니다.\n\n### 주요 시사점\n- 시스템 모니터링 및 성능 지표 분석이 중요합니다.\n- 클라우드 환경 및 온프레미스 데이터베이스의 최적화 사례를 참고해야 합니다.\n\n## 3. 권장 사항\n공식 문서를 검토하고, 변경 사항을 운영 환경에 적용하기 전에 반드시 테스트 시스템에서 검증하시기 바랍니다.",
+      "category": "Database News",
+      "tags": [
+        "Oracle",
+        "Database",
+        "Performance"
+      ],
+      "db_version": "19c/23c",
+      "os": "Linux",
+      "source_type": "rss_auto",
+      "source_raw_data_id": "CBMickFVX3lxTFAzTV93TldUaEZZbV83bW12bnhUazNJaUJzekx0Sm51QWNRNVd2ZkZaSEdaTWk1eTJZRTJlSkF4S0NJNE1aMFIwVnhtMnl2NFB2T1ZsMVlvczhSaUhBS0hRamllckR3YlpCSFhaNURObVdndw",
+      "date": "2026-12-14"
+    },
     {
       "id": "auto-1798765252338-0",
       "title": "AI 컴퓨팅부터 오라클까지…인젝티브 생태계 상승 호재 있나 - 핀포인트뉴스",
